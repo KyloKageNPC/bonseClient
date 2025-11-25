@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dir /s \"C:\\Users\\cchil\\Desktop\\bonseClient\\bonse_client\\lib\")",
+      "Bash(dir \"C:\\Users\\cchil\\Desktop\\b2\" /s /b)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

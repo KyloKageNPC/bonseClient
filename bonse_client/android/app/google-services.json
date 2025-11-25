@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "564300287496",
+    "project_id": "bonsehub",
+    "storage_bucket": "bonsehub.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:564300287496:android:cd8624804122eccef50bbd",
+        "android_client_info": {
+          "package_name": "com.example.bonse_client"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAuQ0a7-fGEAWzwBwYEyhloB32sbBozjA0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
